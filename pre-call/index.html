@@ -465,6 +465,26 @@ footer {
   gtag('js', new Date());
   gtag('config', 'AW-18570925745');
 </script>
+<!-- LinkedIn Insight Tag -->
+<script type="text/javascript">
+_linkedin_partner_id = "10500764";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10500764&fmt=gif" />
+</noscript>
+<!-- Happierleads -->
+<script defer fetchpriority="low" data-cfasync="false" src="https://rest.happierleads.com/v3/script?clientId=aZc5ULEc4FugFuzDfLZask"></script>
 </head>
 <body>
 <nav>
@@ -571,8 +591,14 @@ footer {
     <a href="/blog/">Blog</a>
     <a href="https://www.youtube.com/@matty.outbounda" target="_blank" rel="noopener">YouTube</a>
     <a href="https://calendly.com/matty-outbounda/30min" target="_blank" rel="noopener">Book a Call</a>
+    <a href="/privacy/">Privacy</a>
   </div>
   <div class="footer-copy">&copy; 2026 Outbounda Pty Ltd &middot; Sydney, Australia</div>
 </footer>
+<div id="ob-notice" role="region" aria-label="Tracking notice" style="display:none;position:fixed;left:16px;right:16px;bottom:16px;max-width:600px;margin:0 auto;z-index:9999;background:#13162E;border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:12px 14px;align-items:center;gap:14px;font:14px/1.45 Inter,system-ui,sans-serif;color:rgba(255,255,255,.82);box-shadow:0 10px 30px rgba(0,0,0,.4)">
+  <span style="flex:1">We use cookies and tags from LinkedIn, Google, RB2B and Happierleads to measure our ads and see which companies visit. <a href="/privacy/" style="color:#C4B5FD;text-decoration:underline">Privacy policy</a></span>
+  <button type="button" id="ob-notice-ok" style="flex:none;background:#8B5CF6;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Got it</button>
+</div>
+<script>(function(){var n=document.getElementById('ob-notice');if(!n)return;var seen=false;try{seen=localStorage.getItem('ob-notice')==='1'}catch(e){}if(!seen)n.style.display='flex';document.getElementById('ob-notice-ok').onclick=function(){n.style.display='none';try{localStorage.setItem('ob-notice','1')}catch(e){}};})();</script>
 </body>
 </html>
