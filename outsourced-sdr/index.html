@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outsourced SDR for B2B SaaS in Australia | Outbounda</title>
+<meta name="description" content="Outsourced SDRs for B2B SaaS from an Australian agency based in Sydney. We build the lists, write the scripts and dial every day, so you get meetings without hiring, training or managing a team.">
+<link rel="canonical" href="https://outbounda.io/outsourced-sdr/">
+<meta name="theme-color" content="#0C0E1D">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Outbounda">
+<meta property="og:url" content="https://outbounda.io/outsourced-sdr/">
+<meta property="og:title" content="Outsourced SDR for B2B SaaS in Australia | Outbounda">
+<meta property="og:description" content="Outsourced SDRs for B2B SaaS from an Australian agency based in Sydney. We build the lists, write the scripts and dial every day, so you get meetings without hiring, training or managing a team.">
+<meta property="og:image" content="https://outbounda.io/og.png">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Outsourced SDR for B2B SaaS in Australia | Outbounda">
+<meta name="twitter:description" content="Outsourced SDRs for B2B SaaS from an Australian agency based in Sydney. We build the lists, write the scripts and dial every day, so you get meetings without hiring, training or managing a team.">
+<meta name="twitter:image" content="https://outbounda.io/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Outbounda: shared styles for generated pages (blog, pre-call).
+   Tokens match brand/brand-kit.html. Do not invent colours here. */
+
+:root {
+  --accent: #8B5CF6;
+  --accent-light: #C4B5FD;
+  --bg: #0C0E1D;
+  --bg-2: #13162E;
+  --bg-glow: #1E2150;
+  --card: rgba(255, 255, 255, 0.04);
+  --card-2: rgba(255, 255, 255, 0.07);
+  --border: rgba(255, 255, 255, 0.10);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.52);
+  --subtle: rgba(255, 255, 255, 0.34);
+  --mono: 'SF Mono', 'Fira Code', 'Fira Mono', ui-monospace, Menlo, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ambient glow, same treatment as the home page hero */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 50% at 50% -10%, var(--bg-glow) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ─── NAV ─── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 68px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: rgba(12, 14, 29, 0.82);
+  backdrop-filter: saturate(150%) blur(12px);
+  -webkit-backdrop-filter: saturate(150%) blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+/* Brand wordmark gradient, matches index.html. Never swap the colours. */
+.nav-wordmark, .footer-logo {
+  background: linear-gradient(130deg, #8B5CF6 0%, #C4B5FD 55%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: #fff;                 /* fallback if background-clip is unsupported */
+}
+.nav-wordmark { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+.nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+.nav-links a { color: rgba(255, 255, 255, 0.55); font-size: 14px; font-weight: 500; transition: color .2s; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: #fff; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all .2s;
+  border: none;
+  white-space: nowrap;
+}
+.btn-primary { background: var(--accent); color: #fff; padding: 11px 22px; font-size: 14px; }
+.btn-primary:hover { background: #7C3AED; color: #fff; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(139, 92, 246, .45); }
+.btn-lg { padding: 15px 30px; font-size: 16px; }
+
+/* ─── LAYOUT ─── */
+main { position: relative; z-index: 1; flex: 1 0 auto; padding: 0 6% 100px; }
+.wrap { max-width: 1080px; margin: 0 auto; }
+.wrap-wide { max-width: 1240px; }   /* blog index — gives the 3-up grid room */
+.narrow { max-width: 720px; margin: 0 auto; }
+
+.page-head { padding: 72px 0 48px; }
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 18px;
+}
+h1 {
+  font-size: clamp(34px, 5.5vw, 54px);
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.page-head p { color: var(--muted); font-size: 19px; margin-top: 18px; max-width: 60ch; }
+
+/* ─── BLOG INDEX ───
+   Editorial feed: one image-led card per row, no panel or border around the card.
+   The thumbnail carries the card; everything else hangs off it. */
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px 30px;
+  list-style: none;
+}
+
+.post-card { display: flex; flex-direction: column; height: 100%; }
+
+.post-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-2);
+  margin-bottom: 16px;
+}
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s cubic-bezier(.2, .7, .3, 1);
+}
+.post-card:hover .post-thumb img { transform: scale(1.035); }
+.post-card:hover .post-thumb { border-color: rgba(139, 92, 246, .45); }
+
+/* Play glyph, so a video-backed post reads as one at a glance */
+.thumb-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(12, 14, 29, .62);
+  border: 1px solid rgba(255, 255, 255, .28);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background .25s, border-color .25s;
+}
+.thumb-play::after {
+  content: "";
+  position: absolute;
+  left: 54%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #fff;
+}
+.post-card:hover .thumb-play { background: var(--accent); border-color: transparent; }
+
+.post-thumb-empty {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(140deg, var(--bg-2), rgba(139, 92, 246, .16));
+}
+.post-thumb-empty span {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -.5px;
+  background: linear-gradient(130deg, #8B5CF6 0%, #C4B5FD 55%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--subtle);
+  margin-bottom: 11px;
+}
+.post-meta .dot { width: 3px; height: 3px; border-radius: 50%; background: var(--subtle); }
+.chip {
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 92, 246, .38);
+  background: rgba(139, 92, 246, .10);
+  color: var(--accent-light);
+  letter-spacing: .1em;
+}
+.has-video { color: var(--accent-light); display: inline-flex; align-items: center; gap: 6px; }
+
+.post-card h2 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.022em;
+  line-height: 1.3;
+  color: #fff;
+  margin-bottom: 8px;
+  text-wrap: balance;
+  transition: color .2s;
+}
+.post-card:hover h2 { color: var(--accent-light); }
+.post-card p {
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.58;
+  /* Clamp so a long standfirst can't push one card's byline out of line with the rest */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ─── BYLINE ─── */
+.byline { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 16px; }
+.byline img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex: none;
+}
+.byline div { display: flex; flex-direction: column; line-height: 1.3; }
+.byline-name { color: #fff; font-size: 13px; font-weight: 600; }
+.byline-role { color: var(--subtle); font-size: 11.5px; }
+.byline-lg img { width: 48px; height: 48px; }
+.byline-lg { gap: 12px; }
+.byline-lg .byline-name { font-size: 16px; }
+.byline-lg .byline-role { font-size: 13px; }
+
+.empty {
+  padding: 60px 30px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  color: var(--muted);
+}
+
+/* ─── POST ─── */
+.post-head { padding: 64px 0 36px; }
+.post-head h1 { font-size: clamp(30px, 4.6vw, 46px); }
+.post-head .post-meta { margin: 0 0 20px; }
+.post-standfirst {
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.6;
+  margin-top: 18px;
+  max-width: 62ch;
+}
+.post-head .byline { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--border); }
+
+.video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-2);
+  margin-bottom: 44px;
+}
+.video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+article { font-size: 17.5px; line-height: 1.78; }
+article > * + * { margin-top: 1.35em; }
+article h2 {
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+  color: #fff;
+  margin-top: 2.2em;
+  text-wrap: balance;
+}
+article h3 {
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -.01em;
+  color: #fff;
+  margin-top: 1.9em;
+}
+article p { color: rgba(255, 255, 255, .80); }
+article strong { color: #fff; font-weight: 650; }
+article ul, article ol { padding-left: 1.3em; color: rgba(255, 255, 255, .80); }
+article li + li { margin-top: .5em; }
+article li::marker { color: var(--accent); }
+article a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(196, 181, 253, .4); }
+article a:hover { text-decoration-color: currentColor; }
+article blockquote {
+  border-left: 2px solid var(--accent);
+  padding: 4px 0 4px 22px;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.55;
+}
+article code {
+  font-family: var(--mono);
+  font-size: .87em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  color: var(--accent-light);
+}
+article pre {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  overflow-x: auto;
+}
+article pre code { background: none; border: 0; padding: 0; color: var(--text); }
+article img { max-width: 100%; border-radius: 12px; display: block; }
+article hr { border: 0; border-top: 1px solid var(--border); margin: 2.6em 0; }
+article table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+article th, article td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+article th { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--subtle); font-weight: 500; }
+
+/* ─── PRE-CALL ─── */
+.video-grid { display: grid; gap: 22px; margin-bottom: 56px; }
+.video-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.video-card .video-embed { margin: 0; border: 0; border-radius: 0; border-bottom: 1px solid var(--border); }
+.video-card-body { padding: 22px 26px 26px; }
+.video-card h3 { font-size: 20px; font-weight: 650; letter-spacing: -.015em; color: #fff; margin-bottom: 8px; }
+.video-card p { color: var(--muted); font-size: 16px; }
+
+.checklist { display: grid; gap: 14px; margin-bottom: 48px; list-style: none; }
+.checklist li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 14px;
+  align-items: start;
+  color: rgba(255, 255, 255, .80);
+}
+.checklist svg { margin-top: 5px; flex: none; }
+
+.cta-band {
+  padding: 44px 40px;
+  background: linear-gradient(140deg, var(--bg-2), rgba(139, 92, 246, .10));
+  border: 1px solid rgba(139, 92, 246, .28);
+  border-radius: 20px;
+  text-align: center;
+}
+.cta-band h2 { font-size: 27px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 12px; }
+.cta-band p { color: var(--muted); margin-bottom: 24px; max-width: 48ch; margin-left: auto; margin-right: auto; }
+
+/* ─── FOOTER ─── */
+footer {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  padding: 44px 6%;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 18px 32px;
+  text-align: center;
+}
+.footer-logo { font-size: 15px; font-weight: 700; letter-spacing: -.3px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.footer-links a { color: var(--muted); font-size: 14px; }
+.footer-links a:hover { color: #fff; }
+.footer-copy { color: var(--subtle); font-size: 13px; width: 100%; }
+
+/* 3-up down to 2-up, then a single column on phones */
+@media (max-width: 940px) {
+  .post-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  nav { padding: 0 5%; gap: 12px; }
+  .nav-links { display: none; }
+  main { padding: 0 5% 72px; }
+  .page-head { padding: 48px 0 36px; }
+  .post-list { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .post-card h2 { font-size: 20px; }
+  .post-card p { -webkit-line-clamp: 2; }
+  .post-standfirst { font-size: 17px; }
+  .cta-band { padding: 34px 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .post-card:hover, .btn-primary:hover { transform: none; }
+  .post-card:hover .post-thumb img { transform: none; }
+}
+
+</style>
+<!-- RB2B visitor identification -->
+<script>!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("1N5W0HJZ28O5");</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://outbounda.io/outsourced-sdr/#service",
+      "name": "Outsourced SDR (sales development as a service)",
+      "description": "Outsourced SDRs for B2B SaaS from an Australian agency based in Sydney. We build the lists, write the scripts and dial every day, so you get meetings without hiring, training or managing a team.",
+      "url": "https://outbounda.io/outsourced-sdr/",
+      "provider": {
+        "@id": "https://outbounda.io/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "New Zealand"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "description": "From $7,000 per month, 90-day minimum"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://outbounda.io/#organization",
+      "name": "Outbounda",
+      "url": "https://outbounda.io/",
+      "founder": {
+        "@type": "Person",
+        "name": "Matty Morgan"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sydney",
+        "addressRegion": "NSW",
+        "addressCountry": "AU"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an outsourced SDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A sales development rep who works for an agency instead of your company. They find the right people at your target accounts, call and email them, and book qualified meetings into your sales team's calendar. With us, you get the people, the lists, the data and the process in one retainer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will an agency understand our product?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They need to understand your buyer's problem more than your feature list. At kickoff we ramp up the way an internal SDR would: your demos, your collateral, your last 20 closed customers, what made them buy and who never should. We build the talk tracks from scratch, you sign off every script and email before it goes out, and the live calls tell us fast what's landing and what isn't."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How will we know what you're doing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get a live dashboard with the last 7, 30, 60 and 90 days: meetings booked, held and upcoming, calls, emails, reply rates. There's a shared Slack channel where replies show up as they happen, a written wrap every week, and every call is recorded, so you can listen to any of them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work in our CRM and tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We check your CRM before we contact anyone, so we never reach out to your customers or live deals. We're happy to work inside your own HubSpot, Salesforce or Clay. At the end of the engagement, the enriched database can go straight into your CRM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you do the US?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We run email and LinkedIn into the US, and we call into US time zones. Most clients start in Australia, prove it works there, then add the US."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the work at the end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. At day 90 the scripts, the sequences and everything we've learned about your market are yours to keep."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before we see meetings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually in week two. Week one goes on the list, the scripts and the sequences, and calling starts as soon as you've signed them off. Give it a few months before you judge it on closed revenue, though. A meeting booked in month one can take a quarter or more to close."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should we hire an SDR instead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When outbound already works for you and you need more of it, or when the first call needs real product depth. If you're not sure outbound will work in your market yet, prove it with us first, then hire."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18570925745"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18570925745');
+</script>
+<!-- LinkedIn Insight Tag -->
+<script type="text/javascript">
+_linkedin_partner_id = "10500764";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10500764&fmt=gif" />
+</noscript>
+<!-- Happierleads -->
+<script defer fetchpriority="low" data-cfasync="false" src="https://rest.happierleads.com/v3/script?clientId=aZc5ULEc4FugFuzDfLZask"></script>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo"><span class="nav-wordmark">Outbounda</span></a>
+  <ul class="nav-links">
+    <li><a href="/#how-it-works">How it works</a></li>
+    <li><a href="/#results">Results</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+  </ul>
+  <a href="https://calendly.com/matty-outbounda/30min" class="btn btn-primary" target="_blank" rel="noopener">Book a Call &rarr;</a>
+</nav>
+<!-- generated from content/pages/outsourced-sdr.md by build.py -->
+<main>
+  <div class="narrow">
+    <header class="post-head">
+      
+      <div class="post-meta"><span class="chip">Outsourced SDR, Australia</span></div>
+      <h1>Outsourced SDRs for B2B SaaS, without building an SDR team</h1>
+      <p class="post-standfirst">You found product-market fit on inbound and referrals. Now you need outbound pipeline, without spending six months hiring, ramping and managing SDRs. We build the system and run it for you.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+        <a href="https://calendly.com/matty-outbounda/30min" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Book a Call &rarr;</a>
+      </div>
+    </header>
+    <article>
+<p>A new SDR can cost up to $120K a year, and they take three to six months to ramp. They also need lists, data, tools, a script, a manager and someone to coach them. If they turn out to be the wrong hire, you&rsquo;ve paid for months of salary before you find out.</p>
+<p>We replace all of that with one retainer. Our SDRs dial from Australia every working day, our GTM engineer builds and checks every list, and I run the strategy and messaging on every account myself.</p>
+<h2>What&rsquo;s included</h2>
+<ul>
+<li><strong>Strategy.</strong> Target market, buyers and a no-go list, agreed at kickoff off your last 20 closed customers.</li>
+<li><strong>Lists and data.</strong> Accounts researched, contacts found with direct mobiles and verified emails, your customers and live deals taken out first.</li>
+<li><strong>Messaging.</strong> Call scripts, emails and LinkedIn messages, signed off by you before anything goes out.</li>
+<li><strong>The work.</strong> Multichannel outreach with a heavy focus on the phone: cold calling every day, with cold email and LinkedIn running alongside. Replies handled, meetings booked into your calendar with a handover note.</li>
+<li><strong>GTM engineering.</strong> Workflows, enrichment and data, if you want the system behind your own team as well.</li>
+<li><strong>Reporting.</strong> A shared Slack channel, a live dashboard, a written wrap every week, call recordings and transcripts, and a monthly sit-down on what to stop, change and scale.</li>
+</ul>
+<h2>Results</h2>
+<blockquote>
+<p>&ldquo;Our SDR left the business, and these guys have consistently been able to generate highly qualified meetings since we started.&rdquo;
+Ben Sher, Head of Sales, Vouch</p>
+</blockquote>
+<p><strong>Blue Onion</strong> had their own outbound team and two agencies before us. In under five months with us they closed five deals worth nearly $100K USD, all sourced from cold calling. <a href="/blog/hire-sdr-or-outsource-cold-calling/">What changed, in their AE&rsquo;s words</a>.</p>
+<p><strong>Megaphone Media</strong> ran entirely off referrals. We built their first cold outbound from scratch, and within 60 days they were closing deals from email.</p>
+<p><strong>Alloy Robotics</strong> sells a technical product into a small market. We ran four campaigns, each a different angle, killed the weak ones and put the volume behind the two that landed: 33% and 27% reply rates.</p>
+<h2>What it costs</h2>
+<p>From $7,000 a month, with a 90-day minimum. <a href="/pricing/">Full pricing and what moves it</a>.</p>
+    </article>
+    <div class="cta-band" style="margin:56px 0">
+      <h2>Want to see if it fits?</h2>
+      <p>30 minutes with Matty. You'll leave with a plan for your market, whether or not we work together.</p>
+      <a href="https://calendly.com/matty-outbounda/30min" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Book a Call &rarr;</a>
+    </div>
+    <article>
+<h2>Outsourced SDR vs hiring your own</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Hire an SDR</th>
+<th>Outbounda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost</td>
+<td>Up to $120K a year, plus tools and data</td>
+<td>From $7,000 a month, lists, data and tools included</td>
+</tr>
+<tr>
+<td>Time to first meetings</td>
+<td>Three to six months to ramp</td>
+<td>Usually in week two</td>
+</tr>
+<tr>
+<td>Who manages it</td>
+<td>You or your head of sales</td>
+<td>We do. You take the meetings</td>
+</tr>
+<tr>
+<td>If it isn&rsquo;t working</td>
+<td>You find out months in</td>
+<td>We review at day 30 and decide at day 45</td>
+</tr>
+<tr>
+<td>What you keep</td>
+<td>Whatever they wrote down before leaving</td>
+<td>Scripts, sequences and market learnings, handed over at day 90</td>
+</tr>
+</tbody>
+</table>
+<p>Hiring your own still makes more sense in some cases. If outbound is already booking meetings predictably and you need more volume, or your sale needs deep product knowledge on the first call, an in-house SDR you can train over months may be the better bet. A lot of our clients use us to prove outbound works and learn what the market says, then hire once they know what the job is.</p>
+<h2>Common questions</h2>
+<h3>What is an outsourced SDR?</h3>
+<p>A sales development rep who works for an agency instead of your company. They find the right people at your target accounts, call and email them, and book qualified meetings into your sales team&rsquo;s calendar. With us, you get the people, the lists, the data and the process in one retainer.</p>
+<h3>Will an agency understand our product?</h3>
+<p>They need to understand your buyer&rsquo;s problem more than your feature list. At kickoff we ramp up the way an internal SDR would: your demos, your collateral, your last 20 closed customers, what made them buy and who never should. We build the talk tracks from scratch, you sign off every script and email before it goes out, and the live calls tell us fast what&rsquo;s landing and what isn&rsquo;t.</p>
+<h3>How will we know what you&rsquo;re doing?</h3>
+<p>You get a live dashboard with the last 7, 30, 60 and 90 days: meetings booked, held and upcoming, calls, emails, reply rates. There&rsquo;s a shared Slack channel where replies show up as they happen, a written wrap every week, and every call is recorded, so you can listen to any of them.</p>
+<h3>Do you work in our CRM and tools?</h3>
+<p>Yes. We check your CRM before we contact anyone, so we never reach out to your customers or live deals. We&rsquo;re happy to work inside your own HubSpot, Salesforce or Clay. At the end of the engagement, the enriched database can go straight into your CRM.</p>
+<h3>Can you do the US?</h3>
+<p>Yes. We run email and LinkedIn into the US, and we call into US time zones. Most clients start in Australia, prove it works there, then add the US.</p>
+<h3>Who owns the work at the end?</h3>
+<p>You do. At day 90 the scripts, the sequences and everything we&rsquo;ve learned about your market are yours to keep.</p>
+<h3>How long before we see meetings?</h3>
+<p>Usually in week two. Week one goes on the list, the scripts and the sequences, and calling starts as soon as you&rsquo;ve signed them off. Give it a few months before you judge it on closed revenue, though. A meeting booked in month one can take a quarter or more to close.</p>
+<h3>When should we hire an SDR instead?</h3>
+<p>When outbound already works for you and you need more of it, or when the first call needs real product depth. If you&rsquo;re not sure outbound will work in your market yet, prove it with us first, then hire.</p>
+    </article>
+    <div class="post-meta" style="margin-top:40px"><span>Last updated 3 December 2026</span></div>
+    <div class="cta-band" style="margin:56px 0">
+      <h2>Want to see if it fits?</h2>
+      <p>30 minutes with Matty. You'll leave with a plan for your market, whether or not we work together.</p>
+      <a href="https://calendly.com/matty-outbounda/30min" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Book a Call &rarr;</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="footer-logo">Outbounda</div>
+  <div class="footer-links">
+    <a href="/#how-it-works">How it works</a>
+    <a href="/#results">Results</a>
+    <a href="/blog/">Blog</a>
+    <a href="/cold-calling-agency/">Cold calling agency</a>
+    <a href="/outsourced-sdr/">Outsourced SDR</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="https://www.youtube.com/@matty.outbounda" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://calendly.com/matty-outbounda/30min" target="_blank" rel="noopener">Book a Call</a>
+    <a href="/privacy/">Privacy</a>
+  </div>
+  <div class="footer-copy">&copy; 2026 Outbounda &middot; ABN 99 458 815 719 &middot; Sydney, Australia</div>
+</footer>
+</body>
+</html>
